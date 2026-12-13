@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 858,
+  "verified_direct_companies": 850,
   "fallback_only_companies": 208,
-  "direct_source_failures": 416,
-  "simplify_missing_from_healthy_direct": 199,
+  "direct_source_failures": 426,
+  "simplify_missing_from_healthy_direct": 208,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -117,6 +117,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Arrowstreet Capital",
+      "domain": "arrowstreetcapital.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "AspenTech",
       "domain": "aspentech.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -141,6 +148,13 @@
       "company": "Auto-Owners Insurance",
       "domain": "aoins.wd5.myworkdayjobs.com",
       "job_count": 2,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Axos Bank",
+      "domain": "axos.wd5.myworkdayjobs.com",
+      "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -194,13 +208,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Bracco",
-      "domain": "bracco.wd103.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Bruno Independent Living Aids",
       "domain": "careers-bruno.icims.com",
       "job_count": 1,
@@ -215,6 +222,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "CAE",
+      "domain": "cae.wd3.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "CAS",
       "domain": "recruiting.ultipro.com",
       "job_count": 2,
@@ -224,13 +238,6 @@
     {
       "company": "CDK Global",
       "domain": "cdk.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "CDPHP",
-      "domain": "lthc.wd1.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -288,13 +295,6 @@
       "company": "Cboe",
       "domain": "cboe.wd1.myworkdayjobs.com",
       "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Chatham Financial",
-      "domain": "chathamfinancial.wd501.myworkdayjobs.com",
-      "job_count": 2,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -672,7 +672,7 @@
     {
       "company": "Intuit",
       "domain": "jobs.intuit.com",
-      "job_count": 2,
+      "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
     },
@@ -978,6 +978,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Q2",
+      "domain": "q2ebanking.wd5.myworkdayjobs.com",
+      "job_count": 2,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "QinetiQ",
       "domain": "careers-qinetiqus.icims.com",
       "job_count": 1,
@@ -1001,7 +1008,7 @@
     {
       "company": "RTX",
       "domain": "globalhr.wd5.myworkdayjobs.com",
-      "job_count": 8,
+      "job_count": 7,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1052,13 +1059,6 @@
       "domain": "careers-additionalrovisysopportunities.icims.com",
       "job_count": 1,
       "attempted_adapter": "icims",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Ryan",
-      "domain": "ryan.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
@@ -1475,5 +1475,5 @@
       "reason": "adapter discovered but not yet verified"
     }
   ],
-  "generated_at": 1797073349
+  "generated_at": 1797129662
 }
