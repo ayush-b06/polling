@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 923,
-  "fallback_only_companies": 189,
-  "direct_source_failures": 440,
-  "simplify_missing_from_healthy_direct": 226,
+  "verified_direct_companies": 898,
+  "fallback_only_companies": 191,
+  "direct_source_failures": 468,
+  "simplify_missing_from_healthy_direct": 212,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -51,6 +51,13 @@
       "domain": "aerotech.applytojob.com",
       "job_count": 1,
       "attempted_adapter": "jazzhr",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Allegion",
+      "domain": "allegion.wd5.myworkdayjobs.com",
+      "job_count": 4,
+      "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
@@ -173,6 +180,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Booz Allen",
+      "domain": "bah.wd1.myworkdayjobs.com",
+      "job_count": 4,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Burns Engineering",
       "domain": "www.burns-group.com",
       "job_count": 1,
@@ -185,13 +199,6 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "CSI",
-      "domain": "csiweb.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "CVS Health",
@@ -238,6 +245,13 @@
     {
       "company": "Cboe",
       "domain": "cboe.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Cencora",
+      "domain": "myhrabc.wd5.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -330,13 +344,6 @@
       "company": "Danaher",
       "domain": "danaher.wd1.myworkdayjobs.com",
       "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Delta Dental",
-      "domain": "rhsc.wd5.myworkdayjobs.com",
-      "job_count": 2,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -455,7 +462,7 @@
     {
       "company": "Garmin",
       "domain": "careers.garmin.com",
-      "job_count": 5,
+      "job_count": 4,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
     },
@@ -504,7 +511,7 @@
     {
       "company": "Hewlett Packard Enterprise",
       "domain": "hpe.wd5.myworkdayjobs.com",
-      "job_count": 18,
+      "job_count": 17,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -610,6 +617,13 @@
       "company": "Johnson Controls",
       "domain": "jci.wd5.myworkdayjobs.com",
       "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "KLA",
+      "domain": "kla.wd1.myworkdayjobs.com",
+      "job_count": 11,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -757,13 +771,6 @@
       "company": "Motorola Solutions",
       "domain": "motorolasolutions.wd5.myworkdayjobs.com",
       "job_count": 7,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "NVIDIA",
-      "domain": "nvidia.wd5.myworkdayjobs.com",
-      "job_count": 3,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1216,6 +1223,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Uline",
+      "domain": "uline.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Universal Health Services",
       "domain": "jobs.uhsinc.com",
       "job_count": 2,
@@ -1342,5 +1356,5 @@
       "reason": "adapter discovered but not yet verified"
     }
   ],
-  "generated_at": 1797606711
+  "generated_at": 1797623382
 }
