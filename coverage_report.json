@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 894,
-  "fallback_only_companies": 201,
-  "direct_source_failures": 472,
-  "simplify_missing_from_healthy_direct": 237,
+  "verified_direct_companies": 915,
+  "fallback_only_companies": 199,
+  "direct_source_failures": 448,
+  "simplify_missing_from_healthy_direct": 233,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -38,6 +38,13 @@
       "job_count": 3,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "AeroVironment",
+      "domain": "avav.wd1.myworkdayjobs.com",
+      "job_count": 5,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Aerotech",
@@ -201,13 +208,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "CDPHP",
-      "domain": "lthc.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "CVS Health",
       "domain": "cvshealth.wd1.myworkdayjobs.com",
       "job_count": 1,
@@ -313,13 +313,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Cohesity",
-      "domain": "cohesity.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Compassion International",
       "domain": "compassion.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -372,6 +365,13 @@
       "company": "Danaher",
       "domain": "danaher.wd1.myworkdayjobs.com",
       "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Delta Dental",
+      "domain": "rhsc.wd5.myworkdayjobs.com",
+      "job_count": 2,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -910,14 +910,7 @@
     {
       "company": "Northrop Grumman",
       "domain": "ngc.wd1.myworkdayjobs.com",
-      "job_count": 4,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Oshkosh",
-      "domain": "oshkoshcorporation.wd5.myworkdayjobs.com",
-      "job_count": 2,
+      "job_count": 3,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1342,13 +1335,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Vermeer",
-      "domain": "vermeer.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Viavi Solutions",
       "domain": "viavisolutions.wd1.myworkdayjobs.com",
       "job_count": 1,
@@ -1433,5 +1419,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1797646789
+  "generated_at": 1797688468
 }
