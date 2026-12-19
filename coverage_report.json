@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 910,
-  "fallback_only_companies": 198,
-  "direct_source_failures": 451,
-  "simplify_missing_from_healthy_direct": 245,
+  "verified_direct_companies": 904,
+  "fallback_only_companies": 201,
+  "direct_source_failures": 461,
+  "simplify_missing_from_healthy_direct": 257,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -38,6 +38,13 @@
       "job_count": 3,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "AeroVironment",
+      "domain": "avav.wd1.myworkdayjobs.com",
+      "job_count": 5,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Aerotech",
@@ -173,6 +180,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Booz Allen",
+      "domain": "bah.wd1.myworkdayjobs.com",
+      "job_count": 4,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Boston Dynamics",
       "domain": "bostondynamics.wd1.myworkdayjobs.com",
       "job_count": 3,
@@ -192,6 +206,13 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "CHEP",
+      "domain": "brambles.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "CVS Health",
@@ -614,13 +635,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Intel",
-      "domain": "intel.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Intelliforce-IT Solutions Group",
       "domain": "intelliforceitsolutionsgroup.applytojob.com",
       "job_count": 1,
@@ -831,6 +845,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "NVIDIA",
+      "domain": "nvidia.wd5.myworkdayjobs.com",
+      "job_count": 3,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Nebo",
       "domain": "neboagency.applytojob.com",
       "job_count": 2,
@@ -880,6 +901,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Nordson",
+      "domain": "nordsonhcm.wd501.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "North Atlantic Industries",
       "domain": "recruiting.paylocity.com",
       "job_count": 1,
@@ -890,13 +918,6 @@
       "company": "Northrop Grumman",
       "domain": "ngc.wd1.myworkdayjobs.com",
       "job_count": 3,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "PTC",
-      "domain": "ptc.wd1.myworkdayjobs.com",
-      "job_count": 2,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1412,5 +1433,5 @@
       "reason": "adapter discovered but not yet verified"
     }
   ],
-  "generated_at": 1797703993
+  "generated_at": 1797715118
 }
