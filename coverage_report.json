@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 900,
-  "fallback_only_companies": 201,
-  "direct_source_failures": 463,
-  "simplify_missing_from_healthy_direct": 234,
+  "verified_direct_companies": 917,
+  "fallback_only_companies": 198,
+  "direct_source_failures": 444,
+  "simplify_missing_from_healthy_direct": 220,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -530,6 +530,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Hewlett Packard Enterprise",
+      "domain": "hpe.wd5.myworkdayjobs.com",
+      "job_count": 15,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "HiArc",
       "domain": "jobs.dayforcehcm.com",
       "job_count": 1,
@@ -539,13 +546,6 @@
     {
       "company": "Hottinger Br\u00fcel & Kjaer",
       "domain": "spectris.wd3.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Humana",
-      "domain": "humana.wd5.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -901,6 +901,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "PTC",
+      "domain": "ptc.wd1.myworkdayjobs.com",
+      "job_count": 2,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Paccar",
       "domain": "jobs.paccar.com",
       "job_count": 1,
@@ -1209,20 +1216,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "The Aerospace Corporation",
-      "domain": "aero.wd5.myworkdayjobs.com",
-      "job_count": 4,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "The Federal Reserve System",
-      "domain": "rb.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Thrivent",
       "domain": "thrivent.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -1335,13 +1328,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Vermeer",
-      "domain": "vermeer.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Viavi Solutions",
       "domain": "viavisolutions.wd1.myworkdayjobs.com",
       "job_count": 1,
@@ -1354,13 +1340,6 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Visa",
-      "domain": "visa.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "WOOD Consulting Services",
@@ -1433,5 +1412,5 @@
       "reason": "adapter discovered but not yet verified"
     }
   ],
-  "generated_at": 1797735905
+  "generated_at": 1797757666
 }
