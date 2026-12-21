@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 929,
-  "fallback_only_companies": 182,
-  "direct_source_failures": 427,
-  "simplify_missing_from_healthy_direct": 265,
+  "verified_direct_companies": 914,
+  "fallback_only_companies": 188,
+  "direct_source_failures": 451,
+  "simplify_missing_from_healthy_direct": 253,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -21,7 +21,7 @@
     {
       "company": "ASML",
       "domain": "asml.wd3.myworkdayjobs.com",
-      "job_count": 2,
+      "job_count": 3,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -215,6 +215,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "CHEP",
+      "domain": "brambles.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Calamos Investments",
       "domain": "recruiting2.ultipro.com",
       "job_count": 2,
@@ -243,13 +250,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Cboe",
-      "domain": "cboe.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Cencora",
       "domain": "myhrabc.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -269,6 +269,13 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Citi",
+      "domain": "citi.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "CoServ",
@@ -348,13 +355,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Delta Dental",
-      "domain": "rhsc.wd5.myworkdayjobs.com",
-      "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "DocuSign",
       "domain": "careers.docusign.com",
       "job_count": 3,
@@ -367,13 +367,6 @@
       "job_count": 3,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "DraftKings",
-      "domain": "draftkings.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Draper",
@@ -394,6 +387,13 @@
       "domain": "careers-ebscoind.icims.com",
       "job_count": 1,
       "attempted_adapter": "icims",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Early Warning",
+      "domain": "earlywarning.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
@@ -453,6 +453,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Fort Bend County",
+      "domain": "fortbendcountytx.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Freddie Mac",
       "domain": "freddiemac.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -483,7 +490,7 @@
     {
       "company": "General Dynamics Information Technology",
       "domain": "gdit.wd5.myworkdayjobs.com",
-      "job_count": 2,
+      "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -621,6 +628,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "JSL Technologies",
+      "domain": "recruiting.paylocity.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Jack Henry",
       "domain": "jackhenry.avature.net",
       "job_count": 1,
@@ -644,14 +658,14 @@
     {
       "company": "KLA",
       "domain": "kla.wd1.myworkdayjobs.com",
-      "job_count": 11,
+      "job_count": 8,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "KLA Corporation",
       "domain": "kla.wd1.myworkdayjobs.com",
-      "job_count": 6,
+      "job_count": 4,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -684,13 +698,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Leidos",
-      "domain": "leidos.wd5.myworkdayjobs.com",
-      "job_count": 3,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "LexisNexis Risk Solutions",
       "domain": "relx.wd3.myworkdayjobs.com",
       "job_count": 2,
@@ -702,13 +709,6 @@
       "domain": "hq-lifeway.icims.com",
       "job_count": 2,
       "attempted_adapter": "icims",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Lux Aeterna",
-      "domain": "luxaeterna.applytojob.com",
-      "job_count": 1,
-      "attempted_adapter": "jazzhr",
       "reason": "adapter discovered but not yet verified"
     },
     {
@@ -789,9 +789,9 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Micron Technology",
-      "domain": "micron.wd1.myworkdayjobs.com",
-      "job_count": 1,
+      "company": "NVIDIA",
+      "domain": "nvidia.wd5.myworkdayjobs.com",
+      "job_count": 3,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -866,11 +866,25 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "PURIS",
+      "domain": "recruiting.paylocity.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Paccar",
       "domain": "jobs.paccar.com",
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Pacific Life",
+      "domain": "pacificlife.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Peraton",
@@ -971,6 +985,20 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Rocket Companies",
+      "domain": "quickenloans.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Rockwell Automation",
+      "domain": "rockwellautomation.wd1.myworkdayjobs.com",
+      "job_count": 3,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "RoviSys",
       "domain": "careers-additionalrovisysopportunities.icims.com",
       "job_count": 1,
@@ -1041,6 +1069,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Simpson Strong-Tie",
+      "domain": "strongtie.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Skyworks",
       "domain": "careers.skyworksinc.com",
       "job_count": 1,
@@ -1053,6 +1088,13 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "State Street",
+      "domain": "statestreet.wd1.myworkdayjobs.com",
+      "job_count": 8,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Storable",
@@ -1083,6 +1125,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "T.D. Williamson",
+      "domain": "tdwilliamson.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "TCOM",
       "domain": "recruiting.ultipro.com",
       "job_count": 2,
@@ -1092,7 +1141,7 @@
     {
       "company": "Tesla",
       "domain": "www.tesla.com",
-      "job_count": 14,
+      "job_count": 15,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
     },
@@ -1113,13 +1162,6 @@
     {
       "company": "Thrivent",
       "domain": "thrivent.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Tokio Marine North America Services",
-      "domain": "tmnas.wd5.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -1146,13 +1188,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "USAA",
-      "domain": "usaa.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "USAble Life",
       "domain": "recruiting.ultipro.com",
       "job_count": 2,
@@ -1169,6 +1204,13 @@
     {
       "company": "Uhaul",
       "domain": "uhaul.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Uline",
+      "domain": "uline.wd1.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -1216,11 +1258,11 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Visa",
-      "domain": "visa.wd5.myworkdayjobs.com",
+      "company": "WEG",
+      "domain": "recruiting.paylocity.com",
       "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
     },
     {
       "company": "WOOD Consulting Services",
@@ -1293,5 +1335,5 @@
       "reason": "adapter discovered but not yet verified"
     }
   ],
-  "generated_at": 1797874456
+  "generated_at": 1797897490
 }
