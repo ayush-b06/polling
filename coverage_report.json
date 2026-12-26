@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 913,
-  "fallback_only_companies": 223,
-  "direct_source_failures": 477,
-  "simplify_missing_from_healthy_direct": 237,
+  "verified_direct_companies": 878,
+  "fallback_only_companies": 228,
+  "direct_source_failures": 514,
+  "simplify_missing_from_healthy_direct": 228,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -166,6 +166,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Axos Bank",
+      "domain": "axos.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "BNSF Railway",
       "domain": "bnsf.jobs2web.com",
       "job_count": 1,
@@ -206,6 +213,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Booz Allen",
+      "domain": "bah.wd1.myworkdayjobs.com",
+      "job_count": 4,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Boston Dynamics",
@@ -260,6 +274,13 @@
       "company": "CVS Health",
       "domain": "cvshealth.wd1.myworkdayjobs.com",
       "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Cadence Design Systems",
+      "domain": "cadence.wd1.myworkdayjobs.com",
+      "job_count": 4,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1055,6 +1076,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Proofpoint",
+      "domain": "proofpoint.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Propio Language Services",
       "domain": "recruiting.paylocity.com",
       "job_count": 1,
@@ -1073,6 +1101,13 @@
       "domain": "careers-qinetiqus.icims.com",
       "job_count": 1,
       "attempted_adapter": "icims",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "R1 RCM",
+      "domain": "r1rcm.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
@@ -1193,6 +1228,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Schweitzer Engineering Laboratories",
+      "domain": "selinc.wd1.myworkdayjobs.com",
+      "job_count": 2,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Seagate Technology",
@@ -1461,20 +1503,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Varsity Brands",
-      "domain": "varsitybrands.wd503.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Varsity Brands",
-      "domain": "careers.varsitybrands.com",
-      "job_count": 1,
-      "attempted_adapter": "none",
-      "reason": "unsupported or custom career site"
-    },
-    {
       "company": "Vermeer",
       "domain": "vermeer.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -1587,5 +1615,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798249106
+  "generated_at": 1798271380
 }
