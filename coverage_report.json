@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 919,
-  "fallback_only_companies": 243,
-  "direct_source_failures": 481,
-  "simplify_missing_from_healthy_direct": 232,
+  "verified_direct_companies": 900,
+  "fallback_only_companies": 255,
+  "direct_source_failures": 503,
+  "simplify_missing_from_healthy_direct": 230,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -87,6 +87,13 @@
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Americo Financial Life and Annuity",
+      "domain": "americo.clearcompany.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
     },
     {
       "company": "Analog Devices",
@@ -285,16 +292,16 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "CVS Health",
-      "domain": "cvshealth.wd1.myworkdayjobs.com",
+      "company": "CHEP",
+      "domain": "brambles.wd5.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Cadence Design Systems",
-      "domain": "cadence.wd1.myworkdayjobs.com",
-      "job_count": 4,
+      "company": "CVS Health",
+      "domain": "cvshealth.wd1.myworkdayjobs.com",
+      "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -318,13 +325,6 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "CarMax",
-      "domain": "carmax.wd1.myworkdayjobs.com",
-      "job_count": 3,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Celestica",
@@ -439,6 +439,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Design Ready Controls",
+      "domain": "recruitingbypaycor.com",
+      "job_count": 2,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "DocuSign",
       "domain": "careers.docusign.com",
       "job_count": 3,
@@ -453,6 +460,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Donald Danforth Plant Science Center",
+      "domain": "www.paycomonline.net",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Dow Chemical Company",
       "domain": "dow.wd1.myworkdayjobs.com",
       "job_count": 1,
@@ -463,6 +477,13 @@
       "company": "DraftKings",
       "domain": "draftkings.wd1.myworkdayjobs.com",
       "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Draper",
+      "domain": "draper.wd5.myworkdayjobs.com",
+      "job_count": 2,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -486,6 +507,20 @@
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Edible Brands",
+      "domain": "workforcenow.adp.com",
+      "job_count": 2,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Electronic Theatre Controls (ETC)",
+      "domain": "etcconnect.clearcompany.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
     },
     {
       "company": "Encore",
@@ -514,6 +549,13 @@
       "job_count": 1,
       "attempted_adapter": "icims",
       "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "FEG Investment Advisors",
+      "domain": "recruitingbypaycor.com",
+      "job_count": 2,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
     },
     {
       "company": "Fairwinds Technologies",
@@ -649,6 +691,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Hewlett Packard Enterprise",
+      "domain": "hpe.wd5.myworkdayjobs.com",
+      "job_count": 12,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "HiArc",
       "domain": "jobs.dayforcehcm.com",
       "job_count": 1,
@@ -701,6 +750,13 @@
       "company": "IXL Learning",
       "domain": "www.ixl.com",
       "job_count": 3,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Identity Digital",
+      "domain": "identitydigital.clearcompany.com",
+      "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
     },
@@ -943,6 +999,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Maverick Power",
+      "domain": "maverickpwr.clearcompany.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Medpace",
       "domain": "careers.medpace.com",
       "job_count": 2,
@@ -1078,6 +1141,13 @@
     {
       "company": "North Atlantic Industries",
       "domain": "recruiting.paylocity.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "NorthPoint Development",
+      "domain": "northpoint.clearcompany.com",
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
@@ -1230,6 +1300,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Red Cat Holdings",
+      "domain": "www.paycomonline.net",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Resmed",
       "domain": "resmed.wd3.myworkdayjobs.com",
       "job_count": 1,
@@ -1269,20 +1346,6 @@
       "domain": "careers-additionalrovisysopportunities.icims.com",
       "job_count": 1,
       "attempted_adapter": "icims",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Ruan",
-      "domain": "myjobs.adp.com",
-      "job_count": 2,
-      "attempted_adapter": "none",
-      "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Ruan",
-      "domain": "ruan.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
@@ -1503,9 +1566,23 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Teradyne",
+      "domain": "jobs.teradyne.com",
+      "job_count": 2,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Tesla",
       "domain": "www.tesla.com",
       "job_count": 15,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "TetraMem",
+      "domain": "tetramem.clearcompany.com",
+      "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
     },
@@ -1727,5 +1804,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798296307
+  "generated_at": 1798312738
 }
