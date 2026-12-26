@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 897,
-  "fallback_only_companies": 225,
-  "direct_source_failures": 492,
-  "simplify_missing_from_healthy_direct": 223,
+  "verified_direct_companies": 913,
+  "fallback_only_companies": 223,
+  "direct_source_failures": 477,
+  "simplify_missing_from_healthy_direct": 237,
   "fallback_companies": [
     {
       "company": "AMD",
@@ -173,13 +173,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Badger Meter",
-      "domain": "badgermeter.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Barrios",
       "domain": "careers-barrios.icims.com",
       "job_count": 1,
@@ -229,6 +222,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Britebound",
+      "domain": "recruiting.ultipro.com",
+      "job_count": 2,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Broadridge",
       "domain": "broadridge.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -252,13 +252,6 @@
     {
       "company": "CDPHP",
       "domain": "lthc.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "CHEP",
-      "domain": "brambles.wd5.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -446,13 +439,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Draper",
-      "domain": "draper.wd5.myworkdayjobs.com",
-      "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Drive Medical",
       "domain": "workforcenow.adp.com",
       "job_count": 2,
@@ -625,13 +611,6 @@
       "domain": "healthpeak.applytojob.com",
       "job_count": 1,
       "attempted_adapter": "jazzhr",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Hewlett Packard Enterprise",
-      "domain": "hpe.wd5.myworkdayjobs.com",
-      "job_count": 12,
-      "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
@@ -1039,13 +1018,6 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Parsons",
-      "domain": "parsons.wd5.myworkdayjobs.com",
-      "job_count": 3,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Peraton",
@@ -1489,6 +1461,20 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Varsity Brands",
+      "domain": "varsitybrands.wd503.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Varsity Brands",
+      "domain": "careers.varsitybrands.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Vermeer",
       "domain": "vermeer.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -1508,6 +1494,13 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Visa",
+      "domain": "visa.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "WEG",
@@ -1594,5 +1587,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798234334
+  "generated_at": 1798249106
 }
