@@ -1,9 +1,16 @@
 {
-  "verified_direct_companies": 933,
-  "fallback_only_companies": 251,
-  "direct_source_failures": 465,
-  "simplify_missing_from_healthy_direct": 243,
+  "verified_direct_companies": 907,
+  "fallback_only_companies": 260,
+  "direct_source_failures": 490,
+  "simplify_missing_from_healthy_direct": 241,
   "fallback_companies": [
+    {
+      "company": "ACS Technologies",
+      "domain": "recruitingbypaycor.com",
+      "job_count": 2,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
     {
       "company": "AMD",
       "domain": "careers.amd.com",
@@ -194,6 +201,20 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "BOOST LLC",
+      "domain": "boostllc.clearcompany.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Badger Meter",
+      "domain": "badgermeter.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Barrios",
       "domain": "careers-barrios.icims.com",
       "job_count": 1,
@@ -229,9 +250,9 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Booz Allen",
-      "domain": "bah.wd1.myworkdayjobs.com",
-      "job_count": 4,
+      "company": "Boston Dynamics",
+      "domain": "bostondynamics.wd1.myworkdayjobs.com",
+      "job_count": 3,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -285,13 +306,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "CHEP",
-      "domain": "brambles.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Calamos Investments",
       "domain": "recruiting2.ultipro.com",
       "job_count": 2,
@@ -318,6 +332,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Cencora",
+      "domain": "myhrabc.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Chewy",
@@ -357,6 +378,13 @@
     {
       "company": "Cohesity",
       "domain": "cohesity.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "College Board",
+      "domain": "collegeboard.wd1.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -416,6 +444,13 @@
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Data Device Corporation",
+      "domain": "ddc.clearcompany.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
     },
     {
       "company": "Delta Dental",
@@ -549,6 +584,13 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Fidelity Investments",
+      "domain": "fmr.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Forge Nano",
@@ -1030,6 +1072,13 @@
       "company": "Millennial Software Solutions",
       "domain": "recruiting.paylocity.com",
       "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Mobility Ideal Health",
+      "domain": "recruitingbypaycor.com",
+      "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
     },
@@ -1629,8 +1678,8 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Uhaul",
-      "domain": "uhaul.wd1.myworkdayjobs.com",
+      "company": "Uline",
+      "domain": "uline.wd1.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -1641,6 +1690,13 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "University of Nevada, Reno",
+      "domain": "nshe.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "VSolvit",
@@ -1762,6 +1818,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "ZOLL Medical",
+      "domain": "zoll.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "ZT Systems",
       "domain": "connect.wd1.myworkdayjobs.com",
       "job_count": 1,
@@ -1776,5 +1839,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798326131
+  "generated_at": 1798337797
 }
