@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 907,
-  "fallback_only_companies": 260,
-  "direct_source_failures": 490,
-  "simplify_missing_from_healthy_direct": 241,
+  "verified_direct_companies": 916,
+  "fallback_only_companies": 263,
+  "direct_source_failures": 481,
+  "simplify_missing_from_healthy_direct": 230,
   "fallback_companies": [
     {
       "company": "ACS Technologies",
@@ -299,13 +299,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "CDPHP",
-      "domain": "lthc.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Calamos Investments",
       "domain": "recruiting2.ultipro.com",
       "job_count": 2,
@@ -327,18 +320,18 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "CarMax",
+      "domain": "carmax.wd1.myworkdayjobs.com",
+      "job_count": 3,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Celestica",
       "domain": "careers.celestica.com",
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Cencora",
-      "domain": "myhrabc.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Chewy",
@@ -516,6 +509,20 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "DwyerOmega",
+      "domain": "recruiting.paylocity.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "DwyerOmega",
+      "domain": "dwyeromega.wd503.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "EBSCO",
       "domain": "careers-ebscoind.icims.com",
       "job_count": 1,
@@ -588,6 +595,13 @@
     {
       "company": "Fidelity Investments",
       "domain": "fmr.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "First PREMIER Bank",
+      "domain": "firstpremier.wd503.myworkdayjobs.com",
       "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -733,13 +747,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Hottinger Br\u00fcel & Kjaer",
-      "domain": "spectris.wd3.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Huntington Ingalls Industries",
       "domain": "jobs.hii-tsd.com",
       "job_count": 5,
@@ -829,6 +836,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Intel",
+      "domain": "intel.wd1.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Intelliforce-IT Solutions Group",
@@ -939,13 +953,6 @@
       "company": "Leidos",
       "domain": "leidos.wd5.myworkdayjobs.com",
       "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Lennar",
-      "domain": "lennar.wd1.myworkdayjobs.com",
-      "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1099,6 +1106,13 @@
     {
       "company": "Motorola Solutions",
       "domain": "motorolasolutions.wd5.myworkdayjobs.com",
+      "job_count": 5,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "NVIDIA",
+      "domain": "nvidia.wd5.myworkdayjobs.com",
       "job_count": 5,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
@@ -1377,6 +1391,20 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Ruan",
+      "domain": "myjobs.adp.com",
+      "job_count": 2,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Ruan",
+      "domain": "ruan.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Ryan",
       "domain": "ryan.wd1.myworkdayjobs.com",
       "job_count": 1,
@@ -1431,13 +1459,6 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Schweitzer Engineering Laboratories",
-      "domain": "selinc.wd1.myworkdayjobs.com",
-      "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Seagate Technology",
@@ -1512,6 +1533,13 @@
     {
       "company": "Spatial Front",
       "domain": "recruiting.paylocity.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Spotlight",
+      "domain": "careers.spotlightar.com",
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
@@ -1692,6 +1720,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "University of Chicago",
+      "domain": "uchicago.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "University of Nevada, Reno",
       "domain": "nshe.wd1.myworkdayjobs.com",
       "job_count": 1,
@@ -1839,5 +1874,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798337797
+  "generated_at": 1798361804
 }
