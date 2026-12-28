@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 938,
-  "fallback_only_companies": 254,
-  "direct_source_failures": 455,
-  "simplify_missing_from_healthy_direct": 255,
+  "verified_direct_companies": 933,
+  "fallback_only_companies": 253,
+  "direct_source_failures": 464,
+  "simplify_missing_from_healthy_direct": 258,
   "fallback_companies": [
     {
       "company": "ACS Technologies",
@@ -52,13 +52,6 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "AeroVironment",
-      "domain": "avav.wd1.myworkdayjobs.com",
-      "job_count": 5,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Aerotech",
@@ -628,6 +621,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "GE Vernova",
+      "domain": "gevernova.wd5.myworkdayjobs.com",
+      "job_count": 2,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Gainwell Technologies",
       "domain": "jobs.gainwelltechnologies.com",
       "job_count": 1,
@@ -640,13 +640,6 @@
       "job_count": 4,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "General Dynamics Information Technology",
-      "domain": "gdit.wd5.myworkdayjobs.com",
-      "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "General Dynamics Mission Systems",
@@ -838,13 +831,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Iowa State University",
-      "domain": "isu.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "JSL Technologies",
       "domain": "recruiting.paylocity.com",
       "job_count": 1,
@@ -880,6 +866,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "KLA",
+      "domain": "kla.wd1.myworkdayjobs.com",
+      "job_count": 8,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Keysight Technologies",
       "domain": "jobs.keysight.com",
       "job_count": 16,
@@ -906,6 +899,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Leidos",
+      "domain": "leidos.wd5.myworkdayjobs.com",
+      "job_count": 2,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Lennar",
@@ -1071,7 +1071,7 @@
     {
       "company": "NVIDIA",
       "domain": "nvidia.wd5.myworkdayjobs.com",
-      "job_count": 5,
+      "job_count": 4,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1503,13 +1503,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "State Street",
-      "domain": "statestreet.wd1.myworkdayjobs.com",
-      "job_count": 8,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Storable",
       "domain": "www.storable.com",
       "job_count": 2,
@@ -1804,5 +1797,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798429516
+  "generated_at": 1798461369
 }
