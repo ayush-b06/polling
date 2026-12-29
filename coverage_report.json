@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 953,
-  "fallback_only_companies": 265,
-  "direct_source_failures": 449,
-  "simplify_missing_from_healthy_direct": 272,
+  "verified_direct_companies": 969,
+  "fallback_only_companies": 260,
+  "direct_source_failures": 428,
+  "simplify_missing_from_healthy_direct": 282,
   "fallback_companies": [
     {
       "company": "ACS Technologies",
@@ -628,13 +628,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Fort Bend County",
-      "domain": "fortbendcountytx.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Freddie Mac",
       "domain": "freddiemac.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -871,13 +864,6 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Jabil",
-      "domain": "jabil.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Jack Henry",
@@ -1139,13 +1125,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "NVIDIA",
-      "domain": "nvidia.wd5.myworkdayjobs.com",
-      "job_count": 3,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Nebo",
       "domain": "neboagency.applytojob.com",
       "job_count": 2,
@@ -1305,13 +1284,6 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Q2",
-      "domain": "q2ebanking.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "QinetiQ",
@@ -1643,13 +1615,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "The Federal Reserve System",
-      "domain": "rb.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "The Imagine Group",
       "domain": "recruiting.paylocity.com",
       "job_count": 1,
@@ -1874,5 +1839,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798519625
+  "generated_at": 1798550127
 }
