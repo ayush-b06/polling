@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 952,
-  "fallback_only_companies": 267,
-  "direct_source_failures": 454,
-  "simplify_missing_from_healthy_direct": 230,
+  "verified_direct_companies": 966,
+  "fallback_only_companies": 259,
+  "direct_source_failures": 440,
+  "simplify_missing_from_healthy_direct": 239,
   "fallback_companies": [
     {
       "company": "ACS Technologies",
@@ -28,7 +28,7 @@
     {
       "company": "ASML",
       "domain": "asml.wd3.myworkdayjobs.com",
-      "job_count": 3,
+      "job_count": 2,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -68,25 +68,11 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Agiliti",
-      "domain": "agiliti.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Airborne Maintenance and Engineering Services",
       "domain": "recruiting.ultipro.com",
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Allegion",
-      "domain": "allegion.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Amentum",
@@ -341,20 +327,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "CVS Health",
-      "domain": "cvshealth.wd1.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Cadence Design Systems",
-      "domain": "cadence.wd1.myworkdayjobs.com",
-      "job_count": 4,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Calamos Investments",
       "domain": "recruiting2.ultipro.com",
       "job_count": 2,
@@ -486,13 +458,6 @@
       "job_count": 3,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Design Ready Controls",
-      "domain": "recruitingbypaycor.com",
-      "job_count": 2,
-      "attempted_adapter": "none",
-      "reason": "unsupported or custom career site"
     },
     {
       "company": "DigiFlight",
@@ -894,13 +859,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Jabil",
-      "domain": "jabil.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Jack Henry",
       "domain": "jackhenry.avature.net",
       "job_count": 1,
@@ -969,13 +927,6 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Leidos",
-      "domain": "leidos.wd5.myworkdayjobs.com",
-      "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Leonardo DRS",
@@ -1097,13 +1048,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Michaels Stores",
-      "domain": "michaels.wd5.myworkdayjobs.com",
-      "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Millennial Software Solutions",
       "domain": "recruiting.paylocity.com",
       "job_count": 1,
@@ -1139,16 +1083,16 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Morningstar",
-      "domain": "morningstar.wd5.myworkdayjobs.com",
-      "job_count": 1,
+      "company": "Motorola Solutions",
+      "domain": "motorolasolutions.wd5.myworkdayjobs.com",
+      "job_count": 6,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "Motorola Solutions",
-      "domain": "motorolasolutions.wd5.myworkdayjobs.com",
-      "job_count": 6,
+      "company": "NVIDIA",
+      "domain": "nvidia.wd5.myworkdayjobs.com",
+      "job_count": 3,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1412,13 +1356,6 @@
       "reason": "unsupported or custom career site"
     },
     {
-      "company": "Resmed",
-      "domain": "resmed.wd3.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Rise Internet",
       "domain": "workforcenow.adp.com",
       "job_count": 2,
@@ -1452,6 +1389,13 @@
       "job_count": 3,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Ruan",
+      "domain": "ruan.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Ryan",
@@ -1799,7 +1743,7 @@
     {
       "company": "Visa",
       "domain": "visa.wd5.myworkdayjobs.com",
-      "job_count": 2,
+      "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1888,5 +1832,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798714351
+  "generated_at": 1798741519
 }
