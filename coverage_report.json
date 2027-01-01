@@ -1,8 +1,8 @@
 {
-  "verified_direct_companies": 944,
-  "fallback_only_companies": 256,
-  "direct_source_failures": 473,
-  "simplify_missing_from_healthy_direct": 233,
+  "verified_direct_companies": 917,
+  "fallback_only_companies": 262,
+  "direct_source_failures": 501,
+  "simplify_missing_from_healthy_direct": 234,
   "fallback_companies": [
     {
       "company": "ACS Technologies",
@@ -59,6 +59,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "AeroVironment",
+      "domain": "avav.wd1.myworkdayjobs.com",
+      "job_count": 4,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Aerotech",
@@ -159,6 +166,20 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "Arrowstreet Capital",
+      "domain": "arrowstreetcapital.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "Asbury Automotive Group",
+      "domain": "jobs.dayforcehcm.com",
+      "job_count": 1,
+      "attempted_adapter": "none",
+      "reason": "unsupported or custom career site"
+    },
+    {
       "company": "Ascend Learning",
       "domain": "ascendlearning.jobs.hr.cloud.sap",
       "job_count": 1,
@@ -180,6 +201,13 @@
       "reason": "unsupported or custom career site"
     },
     {
+      "company": "Auto-Owners Insurance",
+      "domain": "aoins.wd5.myworkdayjobs.com",
+      "job_count": 2,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Axos Bank",
       "domain": "axos.wd5.myworkdayjobs.com",
       "job_count": 1,
@@ -199,6 +227,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Badger Meter",
+      "domain": "badgermeter.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Barrios",
@@ -374,6 +409,13 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Citi",
+      "domain": "citi.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Codal",
@@ -598,13 +640,6 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Firefly Aerospace",
-      "domain": "fireflyspace.wd115.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Forge Nano",
@@ -1118,13 +1153,6 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
-      "company": "NVIDIA",
-      "domain": "nvidia.wd5.myworkdayjobs.com",
-      "job_count": 3,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
       "company": "Nebo",
       "domain": "neboagency.applytojob.com",
       "job_count": 2,
@@ -1198,13 +1226,6 @@
       "company": "Northrop Grumman",
       "domain": "ngc.wd1.myworkdayjobs.com",
       "job_count": 2,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
-    },
-    {
-      "company": "Oshkosh",
-      "domain": "oshkoshcorporation.wd5.myworkdayjobs.com",
-      "job_count": 1,
       "attempted_adapter": "workday",
       "reason": "adapter discovered but not yet verified"
     },
@@ -1342,6 +1363,13 @@
       "reason": "adapter discovered but not yet verified"
     },
     {
+      "company": "RaceTrac",
+      "domain": "racetrac.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
       "company": "Red Arch Solutions",
       "domain": "redarchsolutions.applytojob.com",
       "job_count": 3,
@@ -1368,13 +1396,6 @@
       "job_count": 2,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
-    },
-    {
-      "company": "Rocket Companies",
-      "domain": "quickenloans.wd5.myworkdayjobs.com",
-      "job_count": 1,
-      "attempted_adapter": "workday",
-      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Rockwell Automation",
@@ -1424,6 +1445,13 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "Sargent & Lundy",
+      "domain": "sargentlundy.wd503.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Savage Services",
@@ -1606,6 +1634,20 @@
       "job_count": 1,
       "attempted_adapter": "none",
       "reason": "unsupported or custom career site"
+    },
+    {
+      "company": "The Aerospace Corporation",
+      "domain": "aero.wd5.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
+    },
+    {
+      "company": "The Jackson Laboratory",
+      "domain": "thejacksonlaboratory.wd503.myworkdayjobs.com",
+      "job_count": 1,
+      "attempted_adapter": "workday",
+      "reason": "adapter discovered but not yet verified"
     },
     {
       "company": "Toll Brothers",
@@ -1818,5 +1860,5 @@
       "reason": "unsupported or custom career site"
     }
   ],
-  "generated_at": 1798808112
+  "generated_at": 1798836476
 }
